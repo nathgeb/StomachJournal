@@ -1,0 +1,8 @@
+cat > .gitignore << 'EOF'
+StomachJournal
+*.o
+*.exe
+*.out
+.vscode/
+build/
+EOF
