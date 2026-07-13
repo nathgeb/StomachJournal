@@ -7,3 +7,5 @@ StomachJournal
 build/
 EOF
 .venv/
+storage/
+__pycache__/
