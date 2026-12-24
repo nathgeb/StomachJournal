@@ -7,6 +7,9 @@ from data.base import EntryStore
 class JsonEntryStore(EntryStore):
     def __init__(self, filepath="entries.json"):
         self.filepath = filepath
+        folder = os.path.dirname(self.filepath)
+        if folder:
+            os.makedirs(folder, exist_ok=True)
         if not os.path.exists(self.filepath):
             with open(self.filepath, "w") as f:
                 json.dump([], f)
